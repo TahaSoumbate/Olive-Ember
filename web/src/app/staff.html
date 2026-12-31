@@ -1,0 +1,42 @@
+<section class="wrap"><small>Olive & Ember · Staff</small>
+<p class="feedback" role="status">{{message()}}</p>
+@if(house.login){
+<h2>Sign in</h2>
+<form method="post" (ngSubmit)="save('login')"><fieldset [disabled]="!ready()||busy()"><label>Email<input type="email" [(ngModel)]="edit['email']" name="email" autocomplete="username" required></label>
+<label>Password<input type="password" [(ngModel)]="edit['password']" name="password" autocomplete="current-password" required></label><button class="btn" [disabled]="busy()">Sign in</button></fieldset></form>
+}@else{
+<h2>Dashboard</h2>
+<div class="flex flex-wrap gap-2">@for(m of house.access();track m){<button class="capitalize" [class.active]="m===module()" [disabled]="!ready()" (click)="load(m)">{{m}}</button>}<button [disabled]="!ready()||busy()" (click)="save('logout')">Sign out</button></div>
+@if(module();as m){
+<div class="panel"><div>
+@if(['products','staff','categories'].includes(m)){<button (click)="start()">+ New entry</button>}
+@for(row of rows();track row['id']){
+<article><h3>{{row['day']||row['name']||row['headline']}} {{row['genre']}}</h3>
+@if(m==='reservations'||m==='inquiries'){
+<p>{{row['phone']}} · {{row['email']}}</p>{{row['notes']||row['message']}}
+}
+@if(m==='reservations'){
+<p>{{row['starts']}} · {{row['guests']}} guests · {{row['status']}}</p>
+@for(status of row['status']==='pending'?['confirmed','rejected','cancelled']:row['status']==='confirmed'?['cancelled']:[];track status){
+<button (click)="save('',{id:row['id'],status})">{{status==='confirmed'?'Confirm':status==='cancelled'?'Cancel':'Reject'}}</button>}
+}@else{
+@if(row['photo']){<img class="w-24 mb-3" [src]="row['photo']" alt="">}
+<button (click)="start(row)">Edit</button>}</article>
+}@empty{<p>No entries.</p>}</div>
+@if(editing){<form class="edit" (ngSubmit)="save('')"><h3>{{edit['day']||edit['name']||'Edit details'}}</h3>
+@for(k of fields[m];track k){<label>{{k.replace('_id','')}}
+@if(k==='role_id'){<select [name]="k" [(ngModel)]="edit[k]">@for(r of roles;track r){<option [value]="$index+1">{{r}}</option>}</select>}
+@else if(k==='category_id'){<select [name]="k" [(ngModel)]="edit[k]">@for(c of house.data()?.categories;track c.id){<option [value]="c.id">{{c.name}}</option>}</select>}
+@else if(type(k)==='checkbox'){<input type="checkbox" [name]="k" [(ngModel)]="edit[k]">}
+@else if(k==='description'||k==='story'){<textarea [name]="k" [(ngModel)]="edit[k]"></textarea>}
+@else{<input [type]="type(k)" [name]="k" step="any" [(ngModel)]="edit[k]">}</label>}
+@if(m==='products'||m==='music'){
+<label>Replace image<input type="file" accept="image/webp,image/jpeg,image/png" (change)="image=$any($event.target).files[0]"></label>}
+@if(m==='products'){
+@for(o of options;track o;let i=$index){
+<label>Option<input [name]="'option'+i" [(ngModel)]="o.name"></label><label>Extra MAD<input [name]="'price'+i" [(ngModel)]="o.price"></label><button type="button" (click)="options.splice(i,1)">Remove option</button>}
+<button type="button" (click)="options.push({name:'',price:'0'})">Add option</button>
+@if(edit['id']){<button type="button" (click)="remove()">Delete product</button>}}
+<button class="btn" [disabled]="busy()">Save changes</button></form>}</div>
+}@else{<p>Choose a section to get started.</p>}}
+</section>

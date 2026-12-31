@@ -1,0 +1,36 @@
+<section class="hero">
+@for(name of scenes;track name;let i=$index){
+@if(i===0||slide()===i){<img class="scene" [class.active]="slide()===i" [alt]="name" [src]="'/photos/'+(i+1)+'.webp'" [srcset]="'/photos/'+(i+1)+'-sm.webp 720w, /photos/'+(i+1)+'.webp 1672w'" sizes="100vw" [attr.fetchpriority]="i===0?'high':'auto'">}}
+<div class="sparks" aria-hidden="true"><ng-container #canvas/></div>
+<div class="intro"><small>Casablanca <b>✦</b> Morocco</small>
+<h1>{{house.data()?.info?.headline || 'Where flavour'}}<br>meets <i>atmosphere.</i></h1>
+<p>Seasonal plates, wood-fired pizzas and unforgettable evenings in Casablanca.</p>
+<div class="flex flex-wrap gap-4"><a routerLink="/menu" class="btn">Explore the Menu <span>↗</span></a><a routerLink="/" fragment="reserve" class="btn line">Reserve a Table</a></div></div>
+<div class="rail"><a routerLink="/" fragment="about">↓　 Scroll to discover</a><div class="flex items-center gap-4"><span aria-live="polite">0{{slide()+1}}　/　03</span><button aria-label="Previous photo" (click)="slide.set((slide()+2)%3)">←</button><button aria-label="Next photo" (click)="slide.set((slide()+1)%3)">→</button></div></div>
+</section>
+<section class="wrap story" id="about"><small>01　 /　 About Us</small><h2>More than a meal.<br><i>A place to feel the moment.</i></h2>
+<div class="spread">@for(alt of about;track alt;let i=$index){<img loading="lazy" [src]="'/photos/'+(4+i)+'.webp'" [alt]="alt">}
+<p>{{house.data()?.info?.story}}</p></div></section>
+@if(house.data();as d){
+<section class="wrap music" id="music"><small>02　 /　 Live music · Sample programme</small>
+<h2>A different rhythm <i>for every evening.</i></h2>
+<p>Discover the sounds that set the mood at Olive & Ember.</p>
+<div class="split mt-10"><div>@for(day of d.music;track day.id;let i=$index){
+<button (click)="selected.set(i)" [attr.aria-pressed]="(selected()??0)===i"><span>{{day.day}} {{day.day===d.today?' · Today':''}}</span>{{day.genre}} <span>↗</span></button>
+}@empty{No concerts published.}</div>
+@if(d.music[selected()??0];as event){
+<figure aria-live="polite">@for(e of [event];track e.id){<img [src]="e.photo" [alt]="e.alt" loading="lazy"><figcaption><small>{{e.starts}} – {{e.ends}} · {{e.format}}</small><h3>{{e.genre}} {{e.performer}}</h3>{{e.description}}</figcaption>}</figure>}</div></section>
+<section class="wrap paper"><small>03　 /　 From the kitchen</small><h2>House <i>Favourites</i></h2>
+<app-products [items]="house.favourites()" [featured]="true"/>
+<a class="btn mt-10" routerLink="/menu">View Full Menu <span>↗</span></a></section>
+<app-booking id="reserve" [info]="d.info" [hours]="d.hours"/>
+<section class="wrap split" id="visit"><div><small>05　 /　 Visit Us</small><h2>Olive <i>&</i> Ember</h2>
+<p>{{d.info.address||'Street address pending'}} · Casablanca, Morocco</p>
+@if(d.info.phone){<a [href]="'tel:'+d.info.phone">{{d.info.phone}}</a>}
+@if(d.info.email){<a [href]="'mailto:'+d.info.email">{{d.info.email}}</a>}
+@if(!d.info.phone&&!d.info.email){<p>Phone and email pending verification.</p>}
+<h3 class="my-6">Opening hours</h3>
+@for(h of d.hours;track h.day){<div class="flex justify-between py-1">{{h.day}} <span>{{h.closed?'Closed':h.opens+' – '+h.closes}}</span></div>}
+<div class="mt-8 flex gap-3 flex-wrap">@if(d.info.map){<a class="btn" [href]="d.info.map">Directions ↗</a>}@else{<span>Directions pending</span>}<a class="btn line" routerLink="/" fragment="reserve">Reserve a Table</a></div></div>
+<div class="city"><img src="/photos/20.webp" loading="lazy" alt="Walnut doors at the restaurant entrance"><img src="/photos/21.webp" loading="lazy" alt="Casablanca at dusk"></div></section>
+}

@@ -1,0 +1,18 @@
+<a class="skip" href="#content">Skip to content</a>
+<header (keydown.escape)="open.set(false)">
+<a routerLink="/" class="brand" (click)="open.set(false)"><svg width="39" height="48" viewBox="0 0 42 54" fill="none" stroke="currentColor" aria-hidden="true"><path d="M3 50V21a18 18 0 0 1 36 0v29zM8 46V21a13 13 0 0 1 26 0v25M16 46Q16 30 28 16M19 33Q9 32 13 20Q20 26 19 33M20 34Q34 25 30 34L19 38"/><ellipse cx="25" cy="41" rx="3" ry="4"/></svg>Olive <i>&</i> Ember</a>
+<nav [class.shown]="open()" (click)="open.set(false)"><a routerLink="/" fragment="about">About Us</a><a routerLink="/" fragment="music">Live Music</a><a routerLink="/menu">Menu</a><a routerLink="/" fragment="visit">Visit Us</a><a class="mobile-reserve" routerLink="/" fragment="reserve">Reserve a Table</a></nav>
+<a class="btn" routerLink="/" fragment="reserve" (click)="open.set(false)">Reserve a Table <span>↗</span></a>
+<button class="toggle" aria-label="Navigation" [attr.aria-expanded]="open()" (click)="open.set(!open())">{{open()?'×':'☰'}}</button>
+</header>
+<main id="content">
+@if(house.failed()){<div class="notice" role="alert">Restaurant details unavailable. <button (click)="house.refresh()">Retry</button></div>}
+<router-outlet/></main>
+@if(house.data();as d){
+<footer class="wrap">
+<div><h3>Olive & Ember</h3><p>Seasonal dining and live music in Casablanca.</p><p>© {{year}} Olive & Ember</p></div>
+<div><small>Discover</small><a routerLink="/menu">Menu</a><a routerLink="/" fragment="music">Live music</a><a routerLink="/" fragment="reserve">Reserve a table</a></div>
+<div><small>Contact</small><p>{{d.info.address||'Address pending'}}</p>@if(d.info.phone){<a [href]="'tel:'+d.info.phone">{{d.info.phone}}</a>}@if(d.info.email){<a [href]="'mailto:'+d.info.email">{{d.info.email}}</a>}@if(d.info.social){<a [href]="d.info.social">Social profile ↗</a>}
+<details><summary>Privacy policy</summary>Demo only. Booking details are stored for staff review. Use sample data.</details><details><summary>Terms & conditions</summary>Sample menu and events. Requests do not guarantee a table.</details></div>
+<div><small>Opening hours</small>@for(h of d.hours;track h.day){<div class="flex justify-between gap-4">{{h.day}} <span>{{h.closed?'Closed':h.opens+' – '+h.closes}}</span></div>}</div>
+</footer>}

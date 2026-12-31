@@ -1,0 +1,902 @@
+[
+  {
+    "filename": "1.webp",
+    "source": "OpenAI ImageGen / exec-12d882c5-6a18-4474-b80f-5fa74c384a83.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 1672,
+    "height": 941,
+    "alt": "Arched walnut dining room and velvet olive booths",
+    "component": "Hero"
+  },
+  {
+    "filename": "1-sm.webp",
+    "source": "OpenAI ImageGen / exec-12d882c5-6a18-4474-b80f-5fa74c384a83.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 720,
+    "height": 405,
+    "alt": "Arched walnut dining room and velvet olive booths",
+    "component": "Hero"
+  },
+  {
+    "filename": "2.webp",
+    "source": "OpenAI ImageGen / exec-28bc2103-5b38-4aae-b47f-eaa79cff049b.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 1672,
+    "height": 941,
+    "alt": "Basil pizza in front of glowing brick oven",
+    "component": "Hero"
+  },
+  {
+    "filename": "2-sm.webp",
+    "source": "OpenAI ImageGen / exec-28bc2103-5b38-4aae-b47f-eaa79cff049b.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 720,
+    "height": 405,
+    "alt": "Basil pizza in front of glowing brick oven",
+    "component": "Hero"
+  },
+  {
+    "filename": "3.webp",
+    "source": "OpenAI ImageGen / exec-b1177e4f-9762-455c-887b-a67e1b9f9fa3.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 1672,
+    "height": 941,
+    "alt": "Hands plating seared fish at the pass",
+    "component": "Hero"
+  },
+  {
+    "filename": "3-sm.webp",
+    "source": "OpenAI ImageGen / exec-b1177e4f-9762-455c-887b-a67e1b9f9fa3.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 720,
+    "height": 405,
+    "alt": "Hands plating seared fish at the pass",
+    "component": "Hero"
+  },
+  {
+    "filename": "4.webp",
+    "source": "OpenAI ImageGen / exec-e0d77ea6-206c-42ce-9af0-5da39024c336.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 800,
+    "height": 450,
+    "alt": "Chandeliers over olive banquettes",
+    "component": "About"
+  },
+  {
+    "filename": "4-sm.webp",
+    "source": "OpenAI ImageGen / exec-e0d77ea6-206c-42ce-9af0-5da39024c336.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 400,
+    "height": 225,
+    "alt": "Chandeliers over olive banquettes",
+    "component": "About"
+  },
+  {
+    "filename": "5.webp",
+    "source": "OpenAI ImageGen / exec-e0d77ea6-206c-42ce-9af0-5da39024c336.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 800,
+    "height": 450,
+    "alt": "Chef stretching pizza dough",
+    "component": "About"
+  },
+  {
+    "filename": "5-sm.webp",
+    "source": "OpenAI ImageGen / exec-e0d77ea6-206c-42ce-9af0-5da39024c336.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 400,
+    "height": 225,
+    "alt": "Chef stretching pizza dough",
+    "component": "About"
+  },
+  {
+    "filename": "6.webp",
+    "source": "OpenAI ImageGen / exec-e0d77ea6-206c-42ce-9af0-5da39024c336.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 800,
+    "height": 450,
+    "alt": "Heirloom tomatoes, basil, garlic and olive oil",
+    "component": "About"
+  },
+  {
+    "filename": "6-sm.webp",
+    "source": "OpenAI ImageGen / exec-e0d77ea6-206c-42ce-9af0-5da39024c336.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 400,
+    "height": 225,
+    "alt": "Heirloom tomatoes, basil, garlic and olive oil",
+    "component": "About"
+  },
+  {
+    "filename": "7.webp",
+    "source": "OpenAI ImageGen / exec-e0d77ea6-206c-42ce-9af0-5da39024c336.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 800,
+    "height": 450,
+    "alt": "Waiter serving a couple by candlelight",
+    "component": "About"
+  },
+  {
+    "filename": "7-sm.webp",
+    "source": "OpenAI ImageGen / exec-e0d77ea6-206c-42ce-9af0-5da39024c336.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 400,
+    "height": 225,
+    "alt": "Waiter serving a couple by candlelight",
+    "component": "About"
+  },
+  {
+    "filename": "8.webp",
+    "source": "OpenAI ImageGen / exec-cc748245-6566-4363-af18-a5b07669cdc4.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 627,
+    "height": 627,
+    "alt": "Chef garnishing pasta",
+    "component": "About"
+  },
+  {
+    "filename": "8-sm.webp",
+    "source": "OpenAI ImageGen / exec-cc748245-6566-4363-af18-a5b07669cdc4.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 400,
+    "height": 400,
+    "alt": "Chef garnishing pasta",
+    "component": "About"
+  },
+  {
+    "filename": "9.webp",
+    "source": "OpenAI ImageGen / exec-cc748245-6566-4363-af18-a5b07669cdc4.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 627,
+    "height": 627,
+    "alt": "Jazz saxophonist and upright bass",
+    "component": "Music schedule"
+  },
+  {
+    "filename": "9-sm.webp",
+    "source": "OpenAI ImageGen / exec-cc748245-6566-4363-af18-a5b07669cdc4.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 400,
+    "height": 400,
+    "alt": "Jazz saxophonist and upright bass",
+    "component": "Music schedule"
+  },
+  {
+    "filename": "10.webp",
+    "source": "OpenAI ImageGen / exec-cc748245-6566-4363-af18-a5b07669cdc4.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 627,
+    "height": 627,
+    "alt": "Solo acoustic guitarist",
+    "component": "Music schedule"
+  },
+  {
+    "filename": "10-sm.webp",
+    "source": "OpenAI ImageGen / exec-cc748245-6566-4363-af18-a5b07669cdc4.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 400,
+    "height": 400,
+    "alt": "Solo acoustic guitarist",
+    "component": "Music schedule"
+  },
+  {
+    "filename": "11.webp",
+    "source": "OpenAI ImageGen / exec-cc748245-6566-4363-af18-a5b07669cdc4.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 627,
+    "height": 627,
+    "alt": "Soul vocalist and electric bassist",
+    "component": "Music schedule"
+  },
+  {
+    "filename": "11-sm.webp",
+    "source": "OpenAI ImageGen / exec-cc748245-6566-4363-af18-a5b07669cdc4.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 400,
+    "height": 400,
+    "alt": "Soul vocalist and electric bassist",
+    "component": "Music schedule"
+  },
+  {
+    "filename": "12.webp",
+    "source": "OpenAI ImageGen / exec-aec902b5-25b7-4f94-b3a9-8afab519dab8.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 627,
+    "height": 627,
+    "alt": "Bossa nova singer and nylon string guitarist",
+    "component": "Music schedule"
+  },
+  {
+    "filename": "12-sm.webp",
+    "source": "OpenAI ImageGen / exec-aec902b5-25b7-4f94-b3a9-8afab519dab8.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 400,
+    "height": 400,
+    "alt": "Bossa nova singer and nylon string guitarist",
+    "component": "Music schedule"
+  },
+  {
+    "filename": "13.webp",
+    "source": "OpenAI ImageGen / exec-aec902b5-25b7-4f94-b3a9-8afab519dab8.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 627,
+    "height": 627,
+    "alt": "Jazz quintet with trumpet and clarinet",
+    "component": "Music schedule"
+  },
+  {
+    "filename": "13-sm.webp",
+    "source": "OpenAI ImageGen / exec-aec902b5-25b7-4f94-b3a9-8afab519dab8.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 400,
+    "height": 400,
+    "alt": "Jazz quintet with trumpet and clarinet",
+    "component": "Music schedule"
+  },
+  {
+    "filename": "14.webp",
+    "source": "OpenAI ImageGen / exec-aec902b5-25b7-4f94-b3a9-8afab519dab8.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 627,
+    "height": 627,
+    "alt": "Two hand percussionists",
+    "component": "Music schedule"
+  },
+  {
+    "filename": "14-sm.webp",
+    "source": "OpenAI ImageGen / exec-aec902b5-25b7-4f94-b3a9-8afab519dab8.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 400,
+    "height": 400,
+    "alt": "Two hand percussionists",
+    "component": "Music schedule"
+  },
+  {
+    "filename": "15.webp",
+    "source": "OpenAI ImageGen / exec-aec902b5-25b7-4f94-b3a9-8afab519dab8.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 627,
+    "height": 627,
+    "alt": "DJ cueing vinyl at a dark turntable",
+    "component": "Music schedule"
+  },
+  {
+    "filename": "15-sm.webp",
+    "source": "OpenAI ImageGen / exec-aec902b5-25b7-4f94-b3a9-8afab519dab8.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 400,
+    "height": 400,
+    "alt": "DJ cueing vinyl at a dark turntable",
+    "component": "Music schedule"
+  },
+  {
+    "filename": "16.webp",
+    "source": "OpenAI ImageGen / exec-cdd8d3da-623f-443f-8503-525928b0a154.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 627,
+    "height": 627,
+    "alt": "Wood fired garden pizza with peppers and basil",
+    "component": "House Favourites"
+  },
+  {
+    "filename": "16-sm.webp",
+    "source": "OpenAI ImageGen / exec-cdd8d3da-623f-443f-8503-525928b0a154.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 400,
+    "height": 400,
+    "alt": "Wood fired garden pizza with peppers and basil",
+    "component": "House Favourites"
+  },
+  {
+    "filename": "17.webp",
+    "source": "OpenAI ImageGen / exec-cdd8d3da-623f-443f-8503-525928b0a154.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 627,
+    "height": 627,
+    "alt": "Farfalle with tomatoes and basil",
+    "component": "House Favourites"
+  },
+  {
+    "filename": "17-sm.webp",
+    "source": "OpenAI ImageGen / exec-cdd8d3da-623f-443f-8503-525928b0a154.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 400,
+    "height": 400,
+    "alt": "Farfalle with tomatoes and basil",
+    "component": "House Favourites"
+  },
+  {
+    "filename": "18.webp",
+    "source": "OpenAI ImageGen / exec-cdd8d3da-623f-443f-8503-525928b0a154.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 627,
+    "height": 627,
+    "alt": "Latte with rosetta foam",
+    "component": "House Favourites"
+  },
+  {
+    "filename": "18-sm.webp",
+    "source": "OpenAI ImageGen / exec-cdd8d3da-623f-443f-8503-525928b0a154.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 400,
+    "height": 400,
+    "alt": "Latte with rosetta foam",
+    "component": "House Favourites"
+  },
+  {
+    "filename": "19.webp",
+    "source": "OpenAI ImageGen / exec-cdd8d3da-623f-443f-8503-525928b0a154.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 627,
+    "height": 627,
+    "alt": "Harvest salad with roast carrots and greens",
+    "component": "House Favourites"
+  },
+  {
+    "filename": "19-sm.webp",
+    "source": "OpenAI ImageGen / exec-cdd8d3da-623f-443f-8503-525928b0a154.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 400,
+    "height": 400,
+    "alt": "Harvest salad with roast carrots and greens",
+    "component": "House Favourites"
+  },
+  {
+    "filename": "20.webp",
+    "source": "OpenAI ImageGen / exec-9085619b-ccaa-49c7-a916-9808887e15bd.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 627,
+    "height": 627,
+    "alt": "Glowing brass and walnut restaurant entrance at night",
+    "component": "Visit Us"
+  },
+  {
+    "filename": "20-sm.webp",
+    "source": "OpenAI ImageGen / exec-9085619b-ccaa-49c7-a916-9808887e15bd.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 400,
+    "height": 400,
+    "alt": "Glowing brass and walnut restaurant entrance at night",
+    "component": "Visit Us"
+  },
+  {
+    "filename": "21.webp",
+    "source": "OpenAI ImageGen / exec-9085619b-ccaa-49c7-a916-9808887e15bd.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 627,
+    "height": 627,
+    "alt": "Casablanca skyline from a restaurant terrace at dusk",
+    "component": "Visit Us"
+  },
+  {
+    "filename": "21-sm.webp",
+    "source": "OpenAI ImageGen / exec-9085619b-ccaa-49c7-a916-9808887e15bd.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 400,
+    "height": 400,
+    "alt": "Casablanca skyline from a restaurant terrace at dusk",
+    "component": "Visit Us"
+  },
+  {
+    "filename": "22.webp",
+    "source": "OpenAI ImageGen / exec-9085619b-ccaa-49c7-a916-9808887e15bd.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 627,
+    "height": 627,
+    "alt": "Tomato bruschetta",
+    "component": "Menu"
+  },
+  {
+    "filename": "22-sm.webp",
+    "source": "OpenAI ImageGen / exec-9085619b-ccaa-49c7-a916-9808887e15bd.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 400,
+    "height": 400,
+    "alt": "Tomato bruschetta",
+    "component": "Menu"
+  },
+  {
+    "filename": "23.webp",
+    "source": "OpenAI ImageGen / exec-9085619b-ccaa-49c7-a916-9808887e15bd.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 627,
+    "height": 627,
+    "alt": "Burrata with figs",
+    "component": "Menu"
+  },
+  {
+    "filename": "23-sm.webp",
+    "source": "OpenAI ImageGen / exec-9085619b-ccaa-49c7-a916-9808887e15bd.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 400,
+    "height": 400,
+    "alt": "Burrata with figs",
+    "component": "Menu"
+  },
+  {
+    "filename": "24.webp",
+    "source": "OpenAI ImageGen / exec-099dc083-0b39-41e2-84fa-9c4037b45b50.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 627,
+    "height": 627,
+    "alt": "Charred garlic prawns",
+    "component": "Menu"
+  },
+  {
+    "filename": "24-sm.webp",
+    "source": "OpenAI ImageGen / exec-099dc083-0b39-41e2-84fa-9c4037b45b50.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 400,
+    "height": 400,
+    "alt": "Charred garlic prawns",
+    "component": "Menu"
+  },
+  {
+    "filename": "25.webp",
+    "source": "OpenAI ImageGen / exec-099dc083-0b39-41e2-84fa-9c4037b45b50.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 627,
+    "height": 627,
+    "alt": "Seared sea bass with lemon",
+    "component": "Menu"
+  },
+  {
+    "filename": "25-sm.webp",
+    "source": "OpenAI ImageGen / exec-099dc083-0b39-41e2-84fa-9c4037b45b50.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 400,
+    "height": 400,
+    "alt": "Seared sea bass with lemon",
+    "component": "Menu"
+  },
+  {
+    "filename": "26.webp",
+    "source": "OpenAI ImageGen / exec-099dc083-0b39-41e2-84fa-9c4037b45b50.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 627,
+    "height": 627,
+    "alt": "Roast chicken with corn",
+    "component": "Menu"
+  },
+  {
+    "filename": "26-sm.webp",
+    "source": "OpenAI ImageGen / exec-099dc083-0b39-41e2-84fa-9c4037b45b50.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 400,
+    "height": 400,
+    "alt": "Roast chicken with corn",
+    "component": "Menu"
+  },
+  {
+    "filename": "27.webp",
+    "source": "OpenAI ImageGen / exec-099dc083-0b39-41e2-84fa-9c4037b45b50.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 627,
+    "height": 627,
+    "alt": "Grilled ribeye with rosemary",
+    "component": "Menu"
+  },
+  {
+    "filename": "27-sm.webp",
+    "source": "OpenAI ImageGen / exec-099dc083-0b39-41e2-84fa-9c4037b45b50.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 400,
+    "height": 400,
+    "alt": "Grilled ribeye with rosemary",
+    "component": "Menu"
+  },
+  {
+    "filename": "28.webp",
+    "source": "OpenAI ImageGen / exec-aaa32089-497a-4b62-bb99-1253953d78cc.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 627,
+    "height": 627,
+    "alt": "Garden pizza with peppers and basil",
+    "component": "Menu"
+  },
+  {
+    "filename": "28-sm.webp",
+    "source": "OpenAI ImageGen / exec-aaa32089-497a-4b62-bb99-1253953d78cc.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 400,
+    "height": 400,
+    "alt": "Garden pizza with peppers and basil",
+    "component": "Menu"
+  },
+  {
+    "filename": "29.webp",
+    "source": "OpenAI ImageGen / exec-aaa32089-497a-4b62-bb99-1253953d78cc.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 627,
+    "height": 627,
+    "alt": "Wild mushroom pizza",
+    "component": "Menu"
+  },
+  {
+    "filename": "29-sm.webp",
+    "source": "OpenAI ImageGen / exec-aaa32089-497a-4b62-bb99-1253953d78cc.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 400,
+    "height": 400,
+    "alt": "Wild mushroom pizza",
+    "component": "Menu"
+  },
+  {
+    "filename": "30.webp",
+    "source": "OpenAI ImageGen / exec-aaa32089-497a-4b62-bb99-1253953d78cc.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 627,
+    "height": 627,
+    "alt": "Margherita pizza",
+    "component": "Menu"
+  },
+  {
+    "filename": "30-sm.webp",
+    "source": "OpenAI ImageGen / exec-aaa32089-497a-4b62-bb99-1253953d78cc.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 400,
+    "height": 400,
+    "alt": "Margherita pizza",
+    "component": "Menu"
+  },
+  {
+    "filename": "31.webp",
+    "source": "OpenAI ImageGen / exec-aaa32089-497a-4b62-bb99-1253953d78cc.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 627,
+    "height": 627,
+    "alt": "Tomato basil farfalle",
+    "component": "Menu"
+  },
+  {
+    "filename": "31-sm.webp",
+    "source": "OpenAI ImageGen / exec-aaa32089-497a-4b62-bb99-1253953d78cc.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 400,
+    "height": 400,
+    "alt": "Tomato basil farfalle",
+    "component": "Menu"
+  },
+  {
+    "filename": "32.webp",
+    "source": "OpenAI ImageGen / exec-c66c9910-9f70-448f-9a15-ee09755a30d8.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 627,
+    "height": 627,
+    "alt": "Truffle tagliatelle",
+    "component": "Menu"
+  },
+  {
+    "filename": "32-sm.webp",
+    "source": "OpenAI ImageGen / exec-c66c9910-9f70-448f-9a15-ee09755a30d8.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 400,
+    "height": 400,
+    "alt": "Truffle tagliatelle",
+    "component": "Menu"
+  },
+  {
+    "filename": "33.webp",
+    "source": "OpenAI ImageGen / exec-c66c9910-9f70-448f-9a15-ee09755a30d8.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 627,
+    "height": 627,
+    "alt": "Ricotta ravioli",
+    "component": "Menu"
+  },
+  {
+    "filename": "33-sm.webp",
+    "source": "OpenAI ImageGen / exec-c66c9910-9f70-448f-9a15-ee09755a30d8.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 400,
+    "height": 400,
+    "alt": "Ricotta ravioli",
+    "component": "Menu"
+  },
+  {
+    "filename": "34.webp",
+    "source": "OpenAI ImageGen / exec-c66c9910-9f70-448f-9a15-ee09755a30d8.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 627,
+    "height": 627,
+    "alt": "Harvest greens and roast carrots",
+    "component": "Menu"
+  },
+  {
+    "filename": "34-sm.webp",
+    "source": "OpenAI ImageGen / exec-c66c9910-9f70-448f-9a15-ee09755a30d8.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 400,
+    "height": 400,
+    "alt": "Harvest greens and roast carrots",
+    "component": "Menu"
+  },
+  {
+    "filename": "35.webp",
+    "source": "OpenAI ImageGen / exec-c66c9910-9f70-448f-9a15-ee09755a30d8.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 627,
+    "height": 627,
+    "alt": "Orange and fennel salad",
+    "component": "Menu"
+  },
+  {
+    "filename": "35-sm.webp",
+    "source": "OpenAI ImageGen / exec-c66c9910-9f70-448f-9a15-ee09755a30d8.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 400,
+    "height": 400,
+    "alt": "Orange and fennel salad",
+    "component": "Menu"
+  },
+  {
+    "filename": "36.webp",
+    "source": "OpenAI ImageGen / exec-4218cb65-1622-4fae-9906-99c9020d7f0b.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 627,
+    "height": 627,
+    "alt": "Dark chocolate tart",
+    "component": "Menu"
+  },
+  {
+    "filename": "36-sm.webp",
+    "source": "OpenAI ImageGen / exec-4218cb65-1622-4fae-9906-99c9020d7f0b.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 400,
+    "height": 400,
+    "alt": "Dark chocolate tart",
+    "component": "Menu"
+  },
+  {
+    "filename": "37.webp",
+    "source": "OpenAI ImageGen / exec-4218cb65-1622-4fae-9906-99c9020d7f0b.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 627,
+    "height": 627,
+    "alt": "Tiramisu",
+    "component": "Menu"
+  },
+  {
+    "filename": "37-sm.webp",
+    "source": "OpenAI ImageGen / exec-4218cb65-1622-4fae-9906-99c9020d7f0b.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 400,
+    "height": 400,
+    "alt": "Tiramisu",
+    "component": "Menu"
+  },
+  {
+    "filename": "38.webp",
+    "source": "OpenAI ImageGen / exec-4218cb65-1622-4fae-9906-99c9020d7f0b.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 627,
+    "height": 627,
+    "alt": "Lemon panna cotta",
+    "component": "Menu"
+  },
+  {
+    "filename": "38-sm.webp",
+    "source": "OpenAI ImageGen / exec-4218cb65-1622-4fae-9906-99c9020d7f0b.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 400,
+    "height": 400,
+    "alt": "Lemon panna cotta",
+    "component": "Menu"
+  },
+  {
+    "filename": "39.webp",
+    "source": "OpenAI ImageGen / exec-4218cb65-1622-4fae-9906-99c9020d7f0b.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 627,
+    "height": 627,
+    "alt": "Ceramic cup of cafe latte",
+    "component": "Menu"
+  },
+  {
+    "filename": "39-sm.webp",
+    "source": "OpenAI ImageGen / exec-4218cb65-1622-4fae-9906-99c9020d7f0b.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 400,
+    "height": 400,
+    "alt": "Ceramic cup of cafe latte",
+    "component": "Menu"
+  },
+  {
+    "filename": "40.webp",
+    "source": "OpenAI ImageGen / exec-2ff0a9b3-df72-419b-9420-74b29e4de4e6.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 627,
+    "height": 627,
+    "alt": "Espresso in demitasse",
+    "component": "Menu"
+  },
+  {
+    "filename": "40-sm.webp",
+    "source": "OpenAI ImageGen / exec-2ff0a9b3-df72-419b-9420-74b29e4de4e6.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 400,
+    "height": 400,
+    "alt": "Espresso in demitasse",
+    "component": "Menu"
+  },
+  {
+    "filename": "41.webp",
+    "source": "OpenAI ImageGen / exec-2ff0a9b3-df72-419b-9420-74b29e4de4e6.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 627,
+    "height": 627,
+    "alt": "Mint tea in Moroccan glass",
+    "component": "Menu"
+  },
+  {
+    "filename": "41-sm.webp",
+    "source": "OpenAI ImageGen / exec-2ff0a9b3-df72-419b-9420-74b29e4de4e6.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 400,
+    "height": 400,
+    "alt": "Mint tea in Moroccan glass",
+    "component": "Menu"
+  },
+  {
+    "filename": "42.webp",
+    "source": "OpenAI ImageGen / exec-2ff0a9b3-df72-419b-9420-74b29e4de4e6.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 627,
+    "height": 627,
+    "alt": "Iced lime mint cooler",
+    "component": "Menu"
+  },
+  {
+    "filename": "42-sm.webp",
+    "source": "OpenAI ImageGen / exec-2ff0a9b3-df72-419b-9420-74b29e4de4e6.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 400,
+    "height": 400,
+    "alt": "Iced lime mint cooler",
+    "component": "Menu"
+  },
+  {
+    "filename": "43.webp",
+    "source": "OpenAI ImageGen / exec-2ff0a9b3-df72-419b-9420-74b29e4de4e6.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 627,
+    "height": 627,
+    "alt": "Blood orange spritz",
+    "component": "Menu"
+  },
+  {
+    "filename": "43-sm.webp",
+    "source": "OpenAI ImageGen / exec-2ff0a9b3-df72-419b-9420-74b29e4de4e6.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 400,
+    "height": 400,
+    "alt": "Blood orange spritz",
+    "component": "Menu"
+  },
+  {
+    "filename": "44.webp",
+    "source": "OpenAI ImageGen / exec-7aa2c9b9-9b59-4ef9-af3c-ef18b10440d0.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 627,
+    "height": 627,
+    "alt": "Lamb shank tagine with prunes",
+    "component": "Menu"
+  },
+  {
+    "filename": "44-sm.webp",
+    "source": "OpenAI ImageGen / exec-7aa2c9b9-9b59-4ef9-af3c-ef18b10440d0.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 400,
+    "height": 400,
+    "alt": "Lamb shank tagine with prunes",
+    "component": "Menu"
+  },
+  {
+    "filename": "45.webp",
+    "source": "OpenAI ImageGen / exec-7aa2c9b9-9b59-4ef9-af3c-ef18b10440d0.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 627,
+    "height": 627,
+    "alt": "Seafood saffron risotto",
+    "component": "Menu"
+  },
+  {
+    "filename": "45-sm.webp",
+    "source": "OpenAI ImageGen / exec-7aa2c9b9-9b59-4ef9-af3c-ef18b10440d0.png",
+    "permission": "Original generated demo imagery",
+    "attribution": "None required",
+    "width": 400,
+    "height": 400,
+    "alt": "Seafood saffron risotto",
+    "component": "Menu"
+  }
+]

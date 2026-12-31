@@ -1,0 +1,218 @@
+[
+  {
+    "name": "Bruschetta",
+    "ingredients": "Tomatoes, basil, toasted country bread",
+    "description": "Tomatoes, basil, toasted country bread.",
+    "category_id": 1,
+    "featured": null,
+    "price": 60,
+    "available": true
+  },
+  {
+    "name": "Fig & burrata",
+    "ingredients": "Fresh burrata, figs, olive oil",
+    "description": "Fresh burrata, figs, olive oil.",
+    "category_id": 1,
+    "featured": null,
+    "price": 95,
+    "available": true
+  },
+  {
+    "name": "Garlic prawns",
+    "ingredients": "Prawns, lemon, garlic butter",
+    "description": "Prawns, lemon, garlic butter.",
+    "category_id": 1,
+    "featured": null,
+    "price": 110,
+    "available": true
+  },
+  {
+    "name": "Atlantic sea bass",
+    "ingredients": "Sea bass, lemon, garden herbs",
+    "description": "Sea bass, lemon, garden herbs.",
+    "category_id": 2,
+    "featured": null,
+    "price": 185,
+    "available": true
+  },
+  {
+    "name": "Roast chicken",
+    "ingredients": "Chicken, sweetcorn, jus",
+    "description": "Chicken, sweetcorn, jus.",
+    "category_id": 2,
+    "featured": null,
+    "price": 140,
+    "available": true
+  },
+  {
+    "name": "Ribeye",
+    "ingredients": "Beef, rosemary, sea salt",
+    "description": "Beef, rosemary, sea salt.",
+    "category_id": 2,
+    "featured": null,
+    "price": 240,
+    "available": true
+  },
+  {
+    "name": "Wood-fired garden pizza",
+    "ingredients": "Sweet peppers, basil, tomato, mozzarella",
+    "description": "Sweet peppers, basil, tomato, mozzarella.",
+    "category_id": 3,
+    "featured": 1,
+    "price": 120,
+    "available": true
+  },
+  {
+    "name": "Forest pizza",
+    "ingredients": "Mushrooms, garlic, mozzarella",
+    "description": "Mushrooms, garlic, mozzarella.",
+    "category_id": 3,
+    "featured": null,
+    "price": 135,
+    "available": true
+  },
+  {
+    "name": "Margherita",
+    "ingredients": "San Marzano tomato, basil, mozzarella",
+    "description": "San Marzano tomato, basil, mozzarella.",
+    "category_id": 3,
+    "featured": null,
+    "price": 105,
+    "available": true
+  },
+  {
+    "name": "Basil farfalle",
+    "ingredients": "Bow ties, fresh tomatoes, basil",
+    "description": "Bow ties, fresh tomatoes, basil.",
+    "category_id": 4,
+    "featured": 2,
+    "price": 115,
+    "available": true
+  },
+  {
+    "name": "Truffle tagliatelle",
+    "ingredients": "Egg pasta, truffle, parmesan",
+    "description": "Egg pasta, truffle, parmesan.",
+    "category_id": 4,
+    "featured": null,
+    "price": 150,
+    "available": true
+  },
+  {
+    "name": "Ricotta ravioli",
+    "ingredients": "Pasta, ricotta, sage butter",
+    "description": "Pasta, ricotta, sage butter.",
+    "category_id": 4,
+    "featured": null,
+    "price": 140,
+    "available": false
+  },
+  {
+    "name": "Harvest salad",
+    "ingredients": "Roasted carrots, mixed leaves, vinaigrette",
+    "description": "Roasted carrots, mixed leaves, vinaigrette.",
+    "category_id": 5,
+    "featured": 4,
+    "price": 85,
+    "available": true
+  },
+  {
+    "name": "Fennel & orange",
+    "ingredients": "Fennel, orange, olive oil",
+    "description": "Fennel, orange, olive oil.",
+    "category_id": 5,
+    "featured": null,
+    "price": 75,
+    "available": true
+  },
+  {
+    "name": "Chocolate tart",
+    "ingredients": "Dark chocolate, pastry, sea salt",
+    "description": "Dark chocolate, pastry, sea salt.",
+    "category_id": 6,
+    "featured": null,
+    "price": 80,
+    "available": true
+  },
+  {
+    "name": "Tiramisu",
+    "ingredients": "Espresso, mascarpone, sponge",
+    "description": "Espresso, mascarpone, sponge.",
+    "category_id": 6,
+    "featured": null,
+    "price": 75,
+    "available": true
+  },
+  {
+    "name": "Lemon panna cotta",
+    "ingredients": "Lemon zest, cream, vanilla",
+    "description": "Lemon zest, cream, vanilla.",
+    "category_id": 6,
+    "featured": null,
+    "price": 65,
+    "available": true
+  },
+  {
+    "name": "Café latte",
+    "ingredients": "Espresso, steamed milk",
+    "description": "Espresso, steamed milk.",
+    "category_id": 7,
+    "featured": 3,
+    "price": 40,
+    "available": true
+  },
+  {
+    "name": "Espresso",
+    "ingredients": "A short shot of house coffee",
+    "description": "A short shot of house coffee.",
+    "category_id": 7,
+    "featured": null,
+    "price": 28,
+    "available": true
+  },
+  {
+    "name": "Moroccan mint tea",
+    "ingredients": "Green tea, mint, sugar",
+    "description": "Green tea, mint, sugar.",
+    "category_id": 7,
+    "featured": null,
+    "price": 32,
+    "available": true
+  },
+  {
+    "name": "Lime cooler",
+    "ingredients": "Lime, mint, crushed ice",
+    "description": "Lime, mint, crushed ice.",
+    "category_id": 8,
+    "featured": null,
+    "price": 48,
+    "available": true
+  },
+  {
+    "name": "Blood orange spritz",
+    "ingredients": "Blood orange, sparkling water",
+    "description": "Blood orange, sparkling water.",
+    "category_id": 8,
+    "featured": null,
+    "price": 55,
+    "available": true
+  },
+  {
+    "name": "Lamb tagine",
+    "ingredients": "Braised lamb shank, prunes, almonds",
+    "description": "Braised lamb shank, prunes, almonds.",
+    "category_id": 9,
+    "featured": null,
+    "price": 195,
+    "available": true
+  },
+  {
+    "name": "Saffron risotto",
+    "ingredients": "Rice, shellfish, saffron",
+    "description": "Rice, shellfish, saffron.",
+    "category_id": 9,
+    "featured": null,
+    "price": 210,
+    "available": true
+  }
+]
